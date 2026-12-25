@@ -105,3 +105,5 @@ samples, for a reason that holds across the market's regimes, is the kind that c
 - `NOTICE.md`: where the data comes from.
 [![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
 
+[![make.fun rank](https://make.fun/badge/desk-sharpe-climb-20261224/AIKUN888/sharpe-climb/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![make.fun reward](https://make.fun/badge/desk-sharpe-climb-20261224/AIKUN888/sharpe-climb/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
